@@ -74,7 +74,7 @@
 ## 🧩 Competitive Programming
 
 <p align="center">
-<a href="https://codeforces.com/profile/VivanRV"><img src="https://img.shields.io/badge/Codeforces-1238-green?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
+<a href="https://codeforces.com/profile/VivanRV"><img src="https://img.shields.io/badge/Codeforces-1319-green?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
 <a href="https://leetcode.com/u/Vivan_R_V/"><img src="https://img.shields.io/badge/LeetCode-1541-orange?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
 <a href="https://www.codechef.com/users/vivan_r_v"><img src="https://img.shields.io/badge/CodeChef-1604-blue?style=for-the-badge&logo=codechef&logoColor=white"/></a>
 </p>
